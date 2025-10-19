@@ -1,0 +1,14 @@
+<div>
+  <h2>Users</h2>
+  <div *ngIf="users">
+    <ul>
+      <li *ngFor="let user of users">
+        {{ user.name }} ({{ user.email }})
+        <button (click)="deleteUser(user._id)">Delete</button>
+      </li>
+    </ul>
+  </div>
+  <div *ngIf="!users">
+    <p>Loading...</p>
+  </div>
+</div>

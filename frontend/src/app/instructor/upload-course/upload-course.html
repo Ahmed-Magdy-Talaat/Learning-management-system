@@ -1,0 +1,20 @@
+<div>
+  <h2>Upload Course</h2>
+  <form (ngSubmit)="uploadCourse()">
+    <div>
+      <label for="name">Name:</label>
+      <input type="text" id="name" [(ngModel)]="course.name" name="name" required>
+    </div>
+    <div>
+      <label for="description">Description:</label>
+      <textarea id="description" [(ngModel)]="course.description" name="description" required></textarea>
+    </div>
+    <button type="submit">Upload</button>
+  </form>
+  <div *ngIf="successMessage">
+    {{ successMessage }}
+  </div>
+  <div *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+</div>

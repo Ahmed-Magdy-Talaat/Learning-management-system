@@ -1,0 +1,13 @@
+<div>
+  <h2>Courses</h2>
+  <div *ngIf="courses">
+    <ul>
+      <li *ngFor="let course of courses">
+        <a [routerLink]="['/course', course._id]">{{ course.name }}</a>
+      </li>
+    </ul>
+  </div>
+  <div *ngIf="!courses">
+    <p>Loading...</p>
+  </div>
+</div>

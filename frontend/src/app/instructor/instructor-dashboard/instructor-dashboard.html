@@ -1,0 +1,28 @@
+<div>
+  <h2>Instructor Dashboard</h2>
+
+  <h3>My Courses</h3>
+  <div *ngIf="courses">
+    <ul>
+      <li *ngFor="let course of courses">
+        {{ course.name }}
+        <a [routerLink]="['/instructor/edit-course', course._id]">Edit</a>
+      </li>
+    </ul>
+  </div>
+  <div *ngIf="!courses">
+    <p>Loading courses...</p>
+  </div>
+
+  <h3>My Orders</h3>
+  <div *ngIf="orders">
+    <ul>
+      <li *ngFor="let order of orders">
+        Order ID: {{ order._id }} - Course ID: {{ order.courseId }}
+      </li>
+    </ul>
+  </div>
+  <div *ngIf="!orders">
+    <p>Loading orders...</p>
+  </div>
+</div>

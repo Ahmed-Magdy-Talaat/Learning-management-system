@@ -1,0 +1,7 @@
+<div *ngIf="course">
+  <h2>{{ course.name }}</h2>
+  <p>{{ course.description }}</p>
+</div>
+<div *ngIf="!course">
+  <p>Loading...</p>
+</div>

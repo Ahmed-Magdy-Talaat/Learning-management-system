@@ -1,0 +1,16 @@
+<div>
+  <h2>Create Order</h2>
+  <form (ngSubmit)="createOrder()">
+    <div>
+      <label for="courseId">Course ID:</label>
+      <input type="text" id="courseId" [(ngModel)]="order.courseId" name="courseId" required>
+    </div>
+    <button type="submit">Create Order</button>
+  </form>
+  <div *ngIf="successMessage">
+    {{ successMessage }}
+  </div>
+  <div *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+</div>
